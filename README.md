@@ -60,3 +60,7 @@ I started with basic logic gates and gradually added functions, input validation
 This project is a small step in my learning journey towards Digital Electronics and VLSI.
 
 **More projects and learning ahead!**
+
+# Digital-logic-gate-stimulator
+A beginner friendly python application to stimulate basic logic gates and generate truth table.
+
